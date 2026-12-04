@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Kaique Matheus Vieira Sousa — Analista de Suporte Jr · Redes, Infraestrutura e Hardware · rumo a Analista de Redes / NOC e Cybersecurity">
+  <img src="assets/banner.svg" width="100%" alt="Kaique Matheus Vieira Sousa — Analista de Suporte Jr · Redes, Infraestrutura e Hardware · rumo a Analista de Redes / Infra e Cybersecurity">
 </p>
 
 <p>
